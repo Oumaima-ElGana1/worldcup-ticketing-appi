@@ -1,11 +1,4 @@
-To install dependencies:
-```sh
-bun install
-```
-
-To run:
-```sh
-bun run dev
-```
-
-open http://localhost:3000
+## Membres du groupe
+* **DUBOIS Emma
+* **ESTEBAN Margot
+* **EL GANA Oumaima
