@@ -21,6 +21,9 @@ export class Match{
         if (id<0){
             throw new Error("l'ID du math ne peut pas être négatif.");
         }
+        if(!homeTeam||!awayTeam){
+            throw new Error("Les deux équipes doivent être définies pour un match.")
+        }
         if (homeTeam.name===awayTeam.name){
             throw new Error("Veuillez sélectionner 2 équipes différentes");
         }
