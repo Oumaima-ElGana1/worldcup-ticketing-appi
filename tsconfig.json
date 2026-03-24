@@ -2,9 +2,10 @@
   "compilerOptions": {
     "baseUrl" : "./src",
     "paths" : {
-      "@domain/*": [
-        "domain/*"
-      ],
+      "@domain/*": ["domain/*"],
+      "@infrastructure/*": ["infrastructure/*"],
+      "@application/*": ["infrastructure/*"],
+      "@mock/*": ["infrastructure/mock/*"] 
     },
     "strict": true,
     "jsx": "react-jsx",
